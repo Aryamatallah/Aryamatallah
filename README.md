@@ -1,12 +1,8 @@
-<div align="center">
-
-# Aryam Atallah 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=36&duration=1&pause=100000&color=58A6FF&vCenter=true&width=435&height=50&lines=Aryam+Atallah" alt="Aryam Atallah" />
 
 **Software Developer | Mobile & Web | AI Agents & Automation**
 
 Software Developer with a background in Information Technology, building mobile and web applications and integrating AI-powered solutions.
-
-</div>
 
 ---
 
